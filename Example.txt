@@ -1,0 +1,7 @@
+erster Prompt:
+
+Plane die Entwicklung einer App, die es erlaubt, die Gewinnwahrscheinlichkeit bei Texas Hold'em zu berechnen. Die App soll in ein Frontend und Backend unterteilt sein. Das Backend soll in Go 'objektorientiert' implementiert werden, das Frontend in Dart/Flutter.
+
+
+
+Variante mit 2-dimensionalem int-Array als zugrundeliegende Datenstruktur zur Bewertung einer Hand:

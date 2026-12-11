@@ -1,0 +1,10 @@
+Geben Sie ausschließlich den GitHub-Link für die nachfolgende Aufgabe ab. Das GitHub-Repo hat die Prompts und die Beschreibung des Vergleichs zu enthalten.
+
+
+
+Sie erhalten nur Punkte, wenn Sie am 14. Dezember 2026 in der Vorlesung anwesend sind, um den generierten Code gegebenenfalls präsentieren zu können, und Fragen dazu beantworten können.
+
+
+
+Angabe wie in der Vorlesung am 30. November 2026 besprochen:
+

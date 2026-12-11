@@ -1,0 +1,2 @@
+So I've given you a couple txt, jpg and one pdf.
+Can you Read the Aufgabe.jpg and do the assignment it provides while following the instructions.txt.
